@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark-Light Mods</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <h1>Dark or Light</h1>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum, suscipit!
+    </p>
+
+    <button id="btn">Rejimi Dəyiş</button>
+
+    <div class="calculator">
+      <div class="display-container">
+        <div id="history"></div>
+        <div id="result">0</div>
+      </div>
+
+      <div class="row">
+        <button class="btn-clear" onclick="hesablayici(this)">C</button>
+        <button class="btn-delete" onclick="hesablayici(this)">Del</button>
+      </div>
+
+      <div class="grid">
+
+        <button onclick="hesablayici(this)">7</button>
+        <button onclick="hesablayici(this)">8</button>
+        <button onclick="hesablayici(this)">9</button>
+        <button class="op" onclick="hesablayici(this)">/</button>
+
+        <button onclick="hesablayici(this)">4</button>
+        <button onclick="hesablayici(this)">5</button>
+        <button onclick="hesablayici(this)">6</button>
+        <button class="op" onclick="hesablayici(this)">*</button>
+
+        <button onclick="hesablayici(this)">1</button>
+        <button onclick="hesablayici(this)">2</button>
+        <button onclick="hesablayici(this)">3</button>
+        <button class="op" onclick="hesablayici(this)">-</button>
+
+        <button onclick="hesablayici(this)">.</button>
+        <button onclick="hesablayici(this)">0</button>
+        <button class="btn-equal" onclick="hesablayici(this)">=</button>
+        <button class="op" onclick="hesablayici(this)">+</button>
+        
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+
+  </body>
+</html>
